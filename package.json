@@ -1,0 +1,25 @@
+{
+  "name": "analog-ngp-file-replacements-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:ngtsc": "COMPILATION=ngtsc vite build"
+  },
+  "dependencies": {
+    "@angular/common": "22.3.0",
+    "@angular/compiler": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/platform-browser": "22.3.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1"
+  },
+  "devDependencies": {
+    "@analogjs/vite-plugin-angular": "3.1.0-beta.29",
+    "@angular/build": "22.3.0",
+    "@angular/compiler-cli": "22.3.0",
+    "tsrs": "7.1.0-rc.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.0"
+  }
+}

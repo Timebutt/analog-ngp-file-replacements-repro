@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "paths": { "@acme/env": ["./libs/env/index.ts"] }
+  },
+  "angularCompilerOptions": { "strictTemplates": true }
+}
